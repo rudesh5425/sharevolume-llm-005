@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded', function() { var urlParam = new URLSearchParams(window.location.search).get('url'); var urlDisplay = document.getElementById('urlDisplay'); var image = document.getElementById('image'); if (urlParam) { urlDisplay.textContent = urlParam; } else { image.style.display = 'block'; } });
